@@ -1,0 +1,40 @@
+{
+  "name": "revontuli-escape-room",
+  "version": "1.0.0",
+  "description": "Professional escape room website with animations, multilingual support, and media integration.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "webpack serve --open",
+    "build": "webpack --mode production"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FAHAD11ABBAS/Revontuli-Escape-Room.git"
+  },
+  "keywords": [
+    "escape-room",
+    "website",
+    "finnish",
+    "animations",
+    "professional"
+  ],
+  "author": "Revontuli Escape Room Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FAHAD11ABBAS/Revontuli-Escape-Room/issues"
+  },
+  "homepage": "https://github.com/FAHAD11ABBAS/Revontuli-Escape-Room#readme",
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^6.8.1",
+    "html-webpack-plugin": "^5.5.3",
+    "style-loader": "^3.3.3",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1"
+  }
+}
